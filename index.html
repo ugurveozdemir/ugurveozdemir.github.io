@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uğur Özdemir – Mobil Oyunlar / Mobile Games</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --ink: #1c1c1a;
+    --muted: #5d5d57;
+    --line: #dcdcd4;
+    --card: #f2f2ec;
+    --accent: #d9362b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514;
+      --ink: #efefe9;
+      --muted: #a4a49b;
+      --line: #34342f;
+      --card: #1f1f1d;
+      --accent: #ff6a5c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; }
+  .subtitle { color: var(--muted); margin: 0 0 2rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    margin: 1rem 0;
+  }
+  .card h3 { margin: 0 0 .35rem; font-size: 1.15rem; }
+  .card p { margin: 0 0 .75rem; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 1rem; font-weight: 500; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    color: var(--muted);
+    font-size: .95rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Uğur Özdemir</h1>
+  <p class="subtitle">Bağımsız mobil oyun geliştiricisi · Independent mobile game developer</p>
+
+  <h2>Oyunlar / Games</h2>
+
+  <article class="card">
+    <h3>Car Hard Crush</h3>
+    <p>Ters şeritte akan trafiğe karşı tek parmakla oynanan hızlı arcade sürüş oyunu. / Fast-paced one-finger wrong-way arcade driving game.</p>
+    <div class="links">
+      <a href="/carhardcrush/">Oyun Sayfası / Game Page</a>
+      <a href="/carhardcrush/privacy/">Gizlilik Politikası / Privacy Policy</a>
+    </div>
+  </article>
+
+  <footer>
+    İletişim / Contact: <a href="mailto:ugur3ozdemir@gmail.com">ugur3ozdemir@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
