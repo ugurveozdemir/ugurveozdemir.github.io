@@ -1,145 +1,745 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Car Hard Crush – Arcade Sürüş Oyunu / Driving Game</title>
-<meta name="description" content="Car Hard Crush: Ters şeritte akan trafiğe karşı tek parmakla oynanan hızlı arcade sürüş oyunu. Fast-paced one-finger wrong-way arcade driving game.">
-<link rel="canonical" href="https://ugurveozdemir.github.io/carhardcrush/">
-<meta property="og:title" content="Car Hard Crush – Arcade Sürüş Oyunu / Driving Game">
-<meta property="og:description" content="Ters şeritte akan trafiğe karşı tek parmakla oynanan hızlı arcade sürüş oyunu. Fast-paced one-finger wrong-way arcade driving game.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ugurveozdemir.github.io/carhardcrush/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": ["VideoGame", "MobileApplication"],
-  "name": "Car Hard Crush",
-  "alternateName": ["Car Hard Crush Android", "Car Hard Crush: Ters Şerit"],
-  "description": "Ters şeritte akan trafiğe karşı tek parmakla oynanan hızlı arcade sürüş oyunu. A fast-paced one-finger wrong-way arcade driving game for Android.",
-  "url": "https://ugurveozdemir.github.io/carhardcrush/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush",
-  "installUrl": "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush",
-  "sameAs": [
-    "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
-  ],
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "genre": ["Arcade", "Racing"],
-  "inLanguage": ["tr", "en"],
-  "author": {
-    "@type": "Person",
-    "name": "Uğur Özdemir",
-    "url": "https://ugurveozdemir.github.io/"
-  },
-  "publisher": {
-    "@type": "Person",
-    "name": "Uğur Özdemir",
-    "url": "https://ugurveozdemir.github.io/"
-  },
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock",
-    "url": "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
-  }
-}
-</script>
-<style>
-  :root {
-    --bg: #fafaf7;
-    --ink: #1c1c1a;
-    --muted: #5d5d57;
-    --line: #dcdcd4;
-    --accent: #d9362b;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #151514;
-      --ink: #efefe9;
-      --muted: #a4a49b;
-      --line: #34342f;
-      --accent: #ff6a5c;
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car Hard Crush — Wrong-Way Arcade Driving Game for Android</title>
+  <meta name="description" content="Swipe lanes with one thumb, grab 30 cones, trigger giant Monster wheels, and smash oncoming traffic across 5 day-to-night zones. Free offline Android arcade game.">
+  <meta name="theme-color" content="#0F1016">
+  <link rel="canonical" href="https://ugurveozdemir.github.io/carhardcrush/">
+
+  <!-- Open Graph & Social -->
+  <meta property="og:title" content="Car Hard Crush — Wrong-Way Arcade Driving Game for Android">
+  <meta property="og:description" content="Swipe lanes with one thumb, grab 30 cones, trigger giant Monster wheels, and smash oncoming traffic across 5 day-to-night zones.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ugurveozdemir.github.io/carhardcrush/">
+  <meta property="og:image" content="https://ugurveozdemir.github.io/carhardcrush/images/cover-slalom.jpg">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="1280">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Car Hard Crush — Wrong-Way Arcade Driving Game">
+  <meta name="twitter:description" content="Wrong way, full speed. Crush everything. Free offline Android arcade driving game.">
+  <meta name="twitter:image" content="https://ugurveozdemir.github.io/carhardcrush/images/cover-slalom.jpg">
+
+  <!-- Performance: preload LCP hero image & Google Fonts -->
+  <link rel="preload" as="image" href="./images/cover-slalom.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data for Google Search & AI Overview -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["VideoGame", "MobileApplication"],
+    "name": "Car Hard Crush",
+    "alternateName": ["Car Hard Crush Android", "Car Hard Crush: Wrong Way"],
+    "description": "A fast-paced, one-finger wrong-way arcade driving game for Android. Swipe between lanes, chain close calls, collect 30 cones to transform into Monster Mode, trigger Slow-Mo, and race through 5 day-to-night highway zones offline.",
+    "url": "https://ugurveozdemir.github.io/carhardcrush/",
+    "image": "https://ugurveozdemir.github.io/carhardcrush/images/cover-slalom.jpg",
+    "screenshot": [
+      "https://ugurveozdemir.github.io/carhardcrush/images/monster.jpg",
+      "https://ugurveozdemir.github.io/carhardcrush/images/slow-mo.jpg",
+      "https://ugurveozdemir.github.io/carhardcrush/images/industrial.jpg",
+      "https://ugurveozdemir.github.io/carhardcrush/images/suburb.jpg",
+      "https://ugurveozdemir.github.io/carhardcrush/images/downtown.jpg",
+      "https://ugurveozdemir.github.io/carhardcrush/images/pine-forest.jpg",
+      "https://ugurveozdemir.github.io/carhardcrush/images/witch-town.jpg"
+    ],
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush",
+      "https://www.youtube.com/@chc37chc"
+    ],
+    "operatingSystem": "Android",
+    "applicationCategory": "GameApplication",
+    "genre": ["Arcade", "Racing"],
+    "inLanguage": ["en", "tr"],
+    "author": {
+      "@type": "Person",
+      "name": "Uğur Özdemir",
+      "url": "https://ugurveozdemir.github.io/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Uğur Özdemir",
+      "url": "https://ugurveozdemir.github.io/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
     }
   }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
-  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; }
-  h2 { font-size: 1.2rem; margin: 1.75rem 0 .5rem; }
-  .nav { color: var(--muted); margin: 0 0 1.5rem; }
-  .nav a { color: var(--accent); text-decoration: none; }
-  .nav a:hover { text-decoration: underline; }
-  section + section { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1rem; }
-  ul { padding-left: 1.25rem; }
-  li { margin: .25rem 0; }
-  a { color: var(--accent); }
-  .cta {
-    display: inline-block;
-    margin: .5rem 0 1rem;
-    padding: .65rem 1.2rem;
-    border-radius: 8px;
-    background: var(--accent);
-    color: #fff;
-    font-weight: 600;
-    text-decoration: none;
-  }
-  .cta:hover { opacity: .9; }
-</style>
+  </script>
 </head>
 <body>
-<main>
 
-<p class="nav"><a href="/">← Ana Sayfa / Home</a> · <a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand">Car Hard Crush</a>
 
-<section id="tr" lang="tr">
-  <h1>Car Hard Crush</h1>
-  <p>Ters şeritte akan trafiğe karşı tek parmakla oynanan hızlı arcade sürüş oyunu. Şerit değiştir, kıl payı geçişlerle çarpanını büyüt, güç sandıklarını kapıp canavar kamyona dönüş ve yoluna çıkan araçları ez.</p>
-  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush" rel="noopener">Google Play'den İndir (Android)</a></p>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#mechanics" data-i18n="navMechanics">Mechanics</a>
+        <a href="#zones" data-i18n="navZones">Zones</a>
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      </nav>
 
-  <h2>Öne çıkanlar</h2>
-  <ul>
-    <li>Tek parmakla hızlı şerit değiştirme ve nitro desteği</li>
-    <li>Kıl payı geçiş (Near Miss) komboları ve skor çarpanı</li>
-    <li>Canavar Kamyon ve Ağır Çekim güçlendirmeleri</li>
-    <li>Gündüz, gün batımı, gece ve farklı temalara sahip dinamik yollar</li>
-  </ul>
+      <a
+        href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary btn-primary--sm"
+      >
+        <span>Google Play</span>
+        <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+        </svg>
+      </a>
+    </div>
+  </header>
 
-  <h2>Bağlantılar</h2>
-  <ul>
-    <li><a href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush" rel="noopener">Google Play Store — Car Hard Crush</a></li>
-    <li><a href="./privacy/">Gizlilik Politikası</a></li>
-    <li>Destek ve iletişim: <a href="mailto:ugur3ozdemir@gmail.com">ugur3ozdemir@gmail.com</a></li>
-  </ul>
-</section>
+  <main>
 
-<section id="en" lang="en">
-  <h1>Car Hard Crush</h1>
-  <p>A fast-paced, one-finger arcade driving game set against oncoming traffic. Swipe between lanes, build your score multiplier with close calls, grab power crates to transform into a Monster Truck, and smash through traffic.</p>
-  <p><a class="cta" href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush" rel="noopener">Get it on Google Play (Android)</a></p>
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="hero__glow hero__glow--red" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--yellow" aria-hidden="true"></div>
 
-  <h2>Highlights</h2>
-  <ul>
-    <li>Responsive one-finger lane switching and boost controls</li>
-    <li>Close-call streaks and score multipliers</li>
-    <li>Monster Truck and Slow-Mo power-ups</li>
-    <li>Dynamic highway zones from daytime and sunset to night drives</li>
-  </ul>
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <div class="hero__meta-bar">
+              <p class="hero__meta" data-i18n="heroMeta">Android · Free Download · Offline Play</p>
+              <div class="lang-switch" role="group" aria-label="Language selector">
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+              </div>
+            </div>
 
-  <h2>Links</h2>
-  <ul>
-    <li><a href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush" rel="noopener">Google Play Store — Car Hard Crush</a></li>
-    <li><a href="./privacy/">Privacy Policy</a></li>
-    <li>Support &amp; contact: <a href="mailto:ugur3ozdemir@gmail.com">ugur3ozdemir@gmail.com</a></li>
-  </ul>
-</section>
+            <h1 class="hero__title" data-i18n="heroHeadline">Wrong way, full speed. Crush everything.</h1>
 
-</main>
+            <p class="hero__subhead" data-i18n="heroSubhead">
+              Swipe lanes with one thumb, grab 30 cones, trigger giant Monster wheels, and smash oncoming traffic across 5 day-to-night zones.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
+                </svg>
+                <span data-i18n="heroPrimaryCta">Get it on Google Play</span>
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.8">
+                  <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                </svg>
+              </a>
+
+              <a href="#gallery" class="btn-link">
+                <span data-i18n="heroSecondaryCta">View screenshots</span>
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero__stats">
+              <div>
+                <div class="stat__value mono">5</div>
+                <div class="stat__label" data-i18n="statZonesLabel">Highway zones</div>
+                <div class="stat__note" data-i18n="statZonesNote">Day to night</div>
+              </div>
+              <div>
+                <div class="stat__value mono">30</div>
+                <div class="stat__label" data-i18n="statConesLabel">Cone goal</div>
+                <div class="stat__note" data-i18n="statConesNote">Triggers Monster mode</div>
+              </div>
+              <div>
+                <div class="stat__value mono">1</div>
+                <div class="stat__label" data-i18n="statThumbLabel">Thumb control</div>
+                <div class="stat__note" data-i18n="statThumbNote">Instant lane swipes</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="showcase">
+              <button type="button" class="showcase__peek showcase__peek--prev" data-hero-step="-1" aria-label="Previous screenshot">
+                <img id="hero-prev-img" src="./images/witch-town.jpg" alt="Witch Town at night with a red moon and WEAVE x3 close call" width="720" height="1280" decoding="async">
+              </button>
+
+              <button type="button" class="showcase__peek showcase__peek--next" data-hero-step="1" aria-label="Next screenshot">
+                <img id="hero-next-img" src="./images/monster.jpg" alt="Red car in Monster mode crushing two vehicles sideways under a city overpass" width="720" height="1280" decoding="async">
+              </button>
+
+              <div class="phone-frame">
+                <div class="phone-frame__screen">
+                  <img id="hero-main-img" src="./images/cover-slalom.jpg" alt="Car Hard Crush logo with the red muscle car speeding down the highway" width="720" height="1280" fetchpriority="high" decoding="async">
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase__controls">
+              <button type="button" class="icon-btn" data-hero-step="-1" aria-label="Previous image">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6"/>
+                </svg>
+              </button>
+
+              <div class="showcase__caption">
+                <div id="hero-slide-title" class="showcase__caption-title">Car Hard Crush Cover</div>
+                <div id="hero-slide-count" class="showcase__caption-count mono">1 / 4</div>
+              </div>
+
+              <button type="button" class="icon-btn" data-hero-step="1" aria-label="Next image">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hazard-stripe section-stripe hero__stripe" aria-hidden="true"></div>
+    </section>
+
+    <!-- Mechanics Section -->
+    <section id="mechanics" class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker" data-i18n="mechKicker">01. Core Mechanics</p>
+          <h2 class="section-title" data-i18n="mechTitle">Speed, close calls, and pure destruction</h2>
+          <p class="section-subtitle" data-i18n="mechSubtitle">
+            Every run is built for sharp reflexes. Take risks in oncoming lanes to grow your multiplier and unlock Monster mode.
+          </p>
+        </div>
+
+        <div class="bento">
+          <!-- Card 1: Monster Mode -->
+          <article class="card card--wide card--split">
+            <div class="card__media card__media--side">
+              <img id="mode-img" src="./images/monster.jpg" alt="Red car in Monster mode crushing two vehicles sideways under a city overpass" width="720" height="1280" loading="lazy" decoding="async">
+              <div class="media-scrim" aria-hidden="true"></div>
+              <div id="mode-tag" class="media-tag mono">CRUNCH! +60</div>
+            </div>
+
+            <div class="card__body">
+              <div>
+                <h3 class="card__title" data-i18n="monsterTitle">Grab 30 Cones, Go Monster</h3>
+                <p class="card__desc" data-i18n="monsterDesc">
+                  Collect orange traffic cones (+10 each) to fill the 30-cone meter. Once Monster tires kick in, plow straight through traffic for CRUNCH! (+60) bonuses.
+                </p>
+
+                <div class="meter">
+                  <div class="meter__row">
+                    <span class="meter__label" data-i18n="meterLabel">Cone Meter</span>
+                    <span id="meter-count" class="meter__count mono">30 / 30</span>
+                  </div>
+                  <div class="meter__track">
+                    <div id="meter-fill" class="meter__fill"></div>
+                  </div>
+                  <p id="meter-note" class="meter__note">Monster active — plow straight through oncoming traffic.</p>
+                </div>
+              </div>
+
+              <div class="mode-toggle" role="group" aria-label="Drive mode comparison">
+                <button type="button" id="mode-normal-btn" aria-pressed="false" data-i18n="modeNormalBtn">Cone Run</button>
+                <button type="button" id="mode-monster-btn" class="is-monster-active" aria-pressed="true" data-i18n="modeMonsterBtn">Monster Mode</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Slow-Mo -->
+          <article class="card card--narrow">
+            <div class="card__media card__media--top">
+              <img class="img-crop--slowmo" src="./images/slow-mo.jpg" alt="Car crossing a crimson sunset bridge with Slow-Mo active" width="720" height="1280" loading="lazy" decoding="async">
+              <div class="media-scrim" aria-hidden="true"></div>
+              <div class="media-tag media-tag--right mono">SLOW-MO · 187 KM/H</div>
+            </div>
+            <div class="card__body">
+              <div>
+                <h3 class="card__title" data-i18n="slowTitle">Slow Down Time with Slow-Mo</h3>
+                <p class="card__desc" data-i18n="slowDesc">
+                  Trigger the hourglass power-up when lanes lock up. Thread narrow bridges and grab every cone while oncoming cars crawl.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Weave Combos -->
+          <article class="card card--narrow">
+            <div class="card__media card__media--top">
+              <img class="img-crop--weave" src="./images/industrial.jpg" alt="Sunset Industrial zone showing a WEAVE x3 close-call combo between a truck and bus" width="720" height="1280" loading="lazy" decoding="async">
+              <div class="media-scrim" aria-hidden="true"></div>
+              <div class="media-tag media-tag--right media-tag--yellow mono">WEAVE x3! · +15</div>
+            </div>
+            <div class="card__body">
+              <div>
+                <h3 class="card__title" data-i18n="weaveTitle">Weave Combos</h3>
+                <p class="card__desc" data-i18n="weaveDesc">
+                  Skim past headlights without a scratch. Each close call increments your WEAVE multiplier and awards instant +15 bonus points.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Chaos Waves -->
+          <article class="card card--wide card--split">
+            <div class="card__body card__body--left-order">
+              <div>
+                <div class="hazard-stripe chaos-bar" aria-hidden="true"></div>
+                <h3 class="card__title" data-i18n="chaosTitle">WARNING: CHAOS AHEAD</h3>
+                <p class="card__desc" data-i18n="chaosDesc">
+                  When the black-and-yellow overhead gantry flashes, the pace spikes. Keep your cool as tankers, buses, and trucks close the gap.
+                </p>
+              </div>
+              <div class="chaos-meta mono">
+                <span>DOWNTOWN · 143 KM/H</span>
+                <span>BEST 25,576</span>
+              </div>
+            </div>
+
+            <div class="card__media card__media--side-right">
+              <img class="img-crop--chaos" src="./images/downtown.jpg" alt="Downtown street with overhead WARNING CHAOS AHEAD sign and tanker truck" width="720" height="1280" loading="lazy" decoding="async">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zones Section -->
+    <section id="zones" class="section section--bg section--bordered">
+      <div class="container">
+        <div class="section-head--row">
+          <div class="section-head">
+            <p class="kicker" data-i18n="zonesKicker">02. 5 Dynamic Zones</p>
+            <h2 class="section-title" data-i18n="zonesTitle">One highway from daylight to blood moon</h2>
+            <p class="section-subtitle" data-i18n="zonesSubtitle">
+              Every zone shifts lighting, skyline, and traffic pace. Select a stop on the highway route below to preview it.
+            </p>
+          </div>
+
+          <div class="zone-arrows">
+            <button type="button" class="icon-btn" data-zone-step="-1" aria-label="Previous zone">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" data-zone-step="1" aria-label="Next zone">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="zone-tablist" class="zone-tabs" role="tablist" aria-label="Highway route">
+          <button type="button" class="zone-tab" role="tab" aria-selected="true">
+            <div class="zone-tab__top">
+              <span class="zone-tab__num mono">01</span>
+              <span class="sky-bar sky-bar--suburb" aria-hidden="true"></span>
+            </div>
+            <div class="zone-tab__name">Suburb</div>
+          </button>
+
+          <button type="button" class="zone-tab" role="tab" aria-selected="false">
+            <div class="zone-tab__top">
+              <span class="zone-tab__num mono">02</span>
+              <span class="sky-bar sky-bar--downtown" aria-hidden="true"></span>
+            </div>
+            <div class="zone-tab__name">Downtown</div>
+          </button>
+
+          <button type="button" class="zone-tab" role="tab" aria-selected="false">
+            <div class="zone-tab__top">
+              <span class="zone-tab__num mono">03</span>
+              <span class="sky-bar sky-bar--industrial" aria-hidden="true"></span>
+            </div>
+            <div class="zone-tab__name">Industrial</div>
+          </button>
+
+          <button type="button" class="zone-tab" role="tab" aria-selected="false">
+            <div class="zone-tab__top">
+              <span class="zone-tab__num mono">04</span>
+              <span class="sky-bar sky-bar--pine-forest" aria-hidden="true"></span>
+            </div>
+            <div class="zone-tab__name">Pine Forest</div>
+          </button>
+
+          <button type="button" class="zone-tab" role="tab" aria-selected="false">
+            <div class="zone-tab__top">
+              <span class="zone-tab__num mono">05</span>
+              <span class="sky-bar sky-bar--witch-town" aria-hidden="true"></span>
+            </div>
+            <div class="zone-tab__name">Witch Town</div>
+          </button>
+        </div>
+
+        <div class="zone-stage" role="tabpanel">
+          <div class="zone-stage__info">
+            <div class="highway-sign">
+              <div class="highway-sign__arrow" aria-hidden="true">
+                <svg class="icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
+                </svg>
+              </div>
+              <div class="highway-sign__content">
+                <div id="zone-sign-title" class="highway-sign__title">SUBURB</div>
+                <div class="highway-sign__meta">
+                  <span id="zone-sign-sub" class="highway-sign__sub mono">ZONE 1</span>
+                  <div class="sign-dots" aria-hidden="true">
+                    <span class="sign-dot is-active"></span>
+                    <span class="sign-dot"></span>
+                    <span class="sign-dot"></span>
+                    <span class="sign-dot"></span>
+                    <span class="sign-dot"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="zone-meta">
+                <span id="zone-time">Daylight · Clear Sky</span>
+                <span aria-hidden="true">·</span>
+                <span id="zone-speed" class="zone-meta__speed mono">Captured speed: 135 KM/H</span>
+              </div>
+
+              <h3 id="zone-name" class="zone-name">Suburb</h3>
+              <p id="zone-desc" class="zone-desc">
+                Bright, wide-open starting stretch. Chain orange traffic cones (+10 each) to charge your first Monster transformation fast.
+              </p>
+              <p id="zone-highlights" class="zone-highlights">
+                Cone chains · Suburban streets · Opening speed ramp
+              </p>
+            </div>
+          </div>
+
+          <div class="zone-stage__phone">
+            <div class="phone-frame phone-frame--zone">
+              <div class="phone-frame__screen">
+                <img id="zone-img" src="./images/suburb.jpg" alt="Suburb Zone 1 overhead highway sign with orange cones" width="720" height="1280" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section section--surface section--bordered">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker" data-i18n="featKicker">03. Why Car Hard Crush?</p>
+          <h2 class="section-title" data-i18n="featTitle">Fast launch, immediate arcade action</h2>
+          <p class="section-subtitle" data-i18n="featSubtitle">
+            Created by Uğur Özdemir with a strict focus on punchy mobile arcade driving.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <span class="feature-item__num mono">01.</span>
+            <h3 class="feature-item__title" data-i18n="feat1Title">One-Thumb Swiping</h3>
+            <p class="feature-item__desc" data-i18n="feat1Desc">No cluttered buttons. Flick left or right for crisp lane changes past 190 KM/H.</p>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-item__num mono">02.</span>
+            <h3 class="feature-item__title" data-i18n="feat2Title">Play Offline Anywhere</h3>
+            <p class="feature-item__desc" data-i18n="feat2Desc">Jump straight into a run on the commute or a quick break without needing a connection.</p>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-item__num mono">03.</span>
+            <h3 class="feature-item__title" data-i18n="feat3Title">Comic Impact Popups</h3>
+            <p class="feature-item__desc" data-i18n="feat3Desc">Punchy CRUNCH! and WEAVE x3! bursts make every near miss and smash pop off the screen.</p>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-item__num mono">04.</span>
+            <h3 class="feature-item__title" data-i18n="feat4Title">Cone → Monster Loop</h3>
+            <p class="feature-item__desc" data-i18n="feat4Desc">Chasing 30 cones turns defensive dodging into an offensive smashing spree.</p>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-item__num mono">05.</span>
+            <h3 class="feature-item__title" data-i18n="feat5Title">Escalating Traffic Waves</h3>
+            <p class="feature-item__desc" data-i18n="feat5Desc">Cars, school buses, tanker trucks, and Chaos warnings keep every stretch unpredictable.</p>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-item__num mono">06.</span>
+            <h3 class="feature-item__title" data-i18n="feat6Title">Chase Your Best Run</h3>
+            <p class="feature-item__desc" data-i18n="feat6Desc">Live speedometer and best-score tracking (like 25,576 in the showcase) keep one more run tempting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section section--bg section--bordered">
+      <div class="container">
+        <div class="section-head--row">
+          <div class="section-head">
+            <p class="kicker" data-i18n="galKicker">04. Screenshots</p>
+            <h2 class="section-title" data-i18n="galTitle">Real frames from the game</h2>
+            <p class="section-subtitle" data-i18n="galSubtitle">
+              Click any screenshot to enlarge and browse with keyboard arrows.
+            </p>
+          </div>
+
+          <div class="gallery-filters" role="tablist" aria-label="Gallery filters">
+            <button type="button" class="gallery-filter-btn" role="tab" data-filter="all" aria-selected="true">
+              <span data-i18n="filterAll">All</span> <span class="filter-count mono">(9)</span>
+            </button>
+            <button type="button" class="gallery-filter-btn" role="tab" data-filter="powerups" aria-selected="false">
+              <span data-i18n="filterPowerups">Power-Ups</span> <span class="filter-count mono">(2)</span>
+            </button>
+            <button type="button" class="gallery-filter-btn" role="tab" data-filter="zones" aria-selected="false">
+              <span data-i18n="filterZones">Zones</span> <span class="filter-count mono">(5)</span>
+            </button>
+            <button type="button" class="gallery-filter-btn" role="tab" data-filter="covers" aria-selected="false">
+              <span data-i18n="filterCovers">Covers</span> <span class="filter-count mono">(2)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card" data-index="0">
+            <img src="./images/cover-slalom.jpg" alt="Car Hard Crush logo with the red muscle car speeding down the highway" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Car Hard Crush Cover</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="1">
+            <img src="./images/monster.jpg" alt="Red car in Monster mode crushing two vehicles sideways under a city overpass" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Monster Mode</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="2">
+            <img src="./images/slow-mo.jpg" alt="Car crossing a crimson sunset bridge with Slow-Mo active" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Slow-Mo Power-Up</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="3">
+            <img src="./images/industrial.jpg" alt="Sunset Industrial zone showing a WEAVE x3 close-call combo between a truck and bus" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Industrial · Weave x3</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="4">
+            <img src="./images/suburb.jpg" alt="Suburb Zone 1 highway sign with lines of orange traffic cones on the road" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Suburb · Zone 1</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="5">
+            <img src="./images/downtown.jpg" alt="Downtown street with overhead WARNING CHAOS AHEAD sign and tanker truck" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Downtown · Chaos Ahead</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="6">
+            <img src="./images/pine-forest.jpg" alt="Pine Forest Zone 4 sign under a crimson twilight sky with pine trees" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Pine Forest · Zone 4</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="7">
+            <img src="./images/witch-town.jpg" alt="Witch Town at night with a red moon and WEAVE x3 close call" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Witch Town · Night Combo</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="8">
+            <img src="./images/cover-highway.jpg" alt="Car Hard Crush alternate cover featuring an oncoming white bus in Suburb" width="720" height="1280" loading="lazy" decoding="async">
+            <div class="gallery-card__scrim" aria-hidden="true"></div>
+            <div class="gallery-card__caption">
+              <span class="gallery-card__title">Car Hard Crush · Highway</span>
+              <svg class="gallery-card__expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9 3 3"/></svg>
+            </div>
+          </button>
+
+          <a
+            id="gallery-cta-card"
+            href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gallery-cta"
+          >
+            <div class="hazard-stripe gallery-cta__stripe" aria-hidden="true"></div>
+            <div>
+              <p class="gallery-cta__title" data-i18n="galCtaTitle">Get it on Google Play</p>
+              <p class="gallery-cta__desc" data-i18n="galCtaDesc">Free download, offline play, and endless wrong-way chaos.</p>
+              <div class="gallery-cta__link">
+                <span data-i18n="galCtaLink">Open store</span>
+                <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Download CTA -->
+    <section class="cta-section">
+      <div class="hazard-stripe section-stripe" aria-hidden="true"></div>
+      <div class="container cta-wrap">
+        <div class="cta-box">
+          <div>
+            <p class="kicker">Android · Google Play</p>
+            <h2 class="cta-box__title" data-i18n="ctaTitle">Ready to hit the wrong lane?</h2>
+            <p class="cta-box__desc" data-i18n="ctaSubtitle">
+              Download Car Hard Crush free on Google Play and see how far your next high-speed run takes you.
+            </p>
+
+            <div class="cta-box__actions">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
+                </svg>
+                <span data-i18n="ctaDownload">Download Free on Google Play</span>
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.8">
+                  <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                </svg>
+              </a>
+
+              <button type="button" id="copy-link-btn" class="btn-secondary">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+                <span id="copy-link-label" data-i18n="ctaCopy">Copy Store Link</span>
+              </button>
+            </div>
+
+            <p class="cta-box__pkg mono">com.ugurozdemir.carhardcrush</p>
+          </div>
+
+          <div class="cta-box__phone">
+            <div class="phone-frame phone-frame--cta">
+              <div class="phone-frame__screen">
+                <img src="./images/cover-highway.jpg" alt="Car Hard Crush highway cover art" width="720" height="1280" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="brand">Car Hard Crush</a>
+        <p class="footer__meta" data-i18n="footerMeta">Developer: Uğur Özdemir · © 2026 Uğur Özdemir. All rights reserved.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="/" data-i18n="footerHome">Home</a>
+        <a href="#mechanics" data-i18n="navMechanics">Mechanics</a>
+        <a href="#zones" data-i18n="navZones">Zones</a>
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="./privacy/" data-i18n="footerPrivacy">Privacy Policy</a>
+        <a href="mailto:ugur3ozdemir@gmail.com" data-i18n="footerContact">Contact</a>
+        <a
+          href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer__play"
+          data-i18n="footerPlay"
+        >Google Play Listing</a>
+        <button type="button" id="footer-lang-btn" class="footer__lang mono" data-i18n="footerLangBtn">TR</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__panel">
+      <div class="lightbox__head">
+        <div>
+          <h3 id="lightbox-title" class="lightbox__title"></h3>
+          <p id="lightbox-count" class="lightbox__count mono"></p>
+        </div>
+        <button type="button" id="lightbox-close" class="icon-btn" aria-label="Close">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__stage">
+        <button type="button" id="lightbox-prev" class="icon-btn" aria-label="Previous">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <div class="lightbox__frame">
+          <img id="lightbox-img" src="./images/cover-slalom.jpg" alt="">
+        </div>
+
+        <button type="button" id="lightbox-next" class="icon-btn" aria-label="Next">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+
+      <p id="lightbox-caption" class="lightbox__caption"></p>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
 </body>
 </html>
