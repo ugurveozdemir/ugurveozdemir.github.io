@@ -338,6 +338,10 @@
       footerContact: 'Contact',
       footerHome: 'Home',
       footerLangBtn: 'TR',
+      themeToDark: 'Dark',
+      themeToLight: 'Light',
+      themeAriaDark: 'Switch to dark theme',
+      themeAriaLight: 'Switch to light theme',
     },
     tr: {
       pageTitle: 'Car Hard Crush — Ters Yönde Tam Gaz Arcade Yarış',
@@ -428,17 +432,48 @@
       footerContact: 'İletişim',
       footerHome: 'Ana Sayfa',
       footerLangBtn: 'EN',
+      themeToDark: 'Koyu',
+      themeToLight: 'Açık',
+      themeAriaDark: 'Koyu temaya geç',
+      themeAriaLight: 'Açık temaya geç',
     },
   };
 
   var state = {
     locale: 'en',
+    theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light',
     heroIdx: 0,
     driveMode: 'monster',
     zoneIdx: 0,
     galleryFilter: 'all',
     lightboxIdx: null,
   };
+
+  function applyTheme(nextTheme) {
+    state.theme = nextTheme;
+    var isDark = nextTheme === 'dark';
+    if (isDark) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    try {
+      localStorage.setItem('chc-theme', nextTheme);
+    } catch (err) {
+      // Ignore storage errors in restricted environments
+    }
+
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', isDark ? '#0F1016' : '#F6F5F0');
+    }
+
+    var dict = STRINGS[state.locale];
+    var navThemeBtn = document.getElementById('theme-toggle-btn');
+    var footerThemeBtn = document.getElementById('footer-theme-btn');
+    navThemeBtn.setAttribute('aria-label', isDark ? dict.themeAriaLight : dict.themeAriaDark);
+    footerThemeBtn.textContent = isDark ? dict.themeToLight : dict.themeToDark;
+  }
 
   function stepIndex(current, delta, total) {
     return (current + delta + total) % total;
@@ -601,9 +636,19 @@
     renderZone();
     renderGallery();
     renderLightbox();
+    applyTheme(state.theme);
   }
 
   // Event bindings
+  document.getElementById('theme-toggle-btn').addEventListener('click', function () {
+    applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+  });
+
+  document.getElementById('footer-theme-btn').addEventListener('click', function () {
+    applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+  });
+
+  applyTheme(state.theme);
   document.querySelectorAll('.lang-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       applyLocale(btn.dataset.lang);

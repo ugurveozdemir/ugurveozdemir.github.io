@@ -5,8 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Car Hard Crush — Wrong-Way Arcade Driving Game for Android</title>
   <meta name="description" content="Swipe lanes with one thumb, grab 30 cones, trigger giant Monster wheels, and smash oncoming traffic across 5 day-to-night zones. Free offline Android arcade game.">
-  <meta name="theme-color" content="#0F1016">
+  <meta name="theme-color" content="#F6F5F0">
   <link rel="canonical" href="https://ugurveozdemir.github.io/carhardcrush/">
+  <script>
+    try {
+      if (localStorage.getItem('chc-theme') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  </script>
 
   <!-- Open Graph & Social -->
   <meta property="og:title" content="Car Hard Crush — Wrong-Way Arcade Driving Game for Android">
@@ -93,17 +100,28 @@
         <a href="#gallery" data-i18n="navGallery">Gallery</a>
       </nav>
 
-      <a
-        href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="btn-primary btn-primary--sm"
-      >
-        <span>Google Play</span>
-        <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-        </svg>
-      </a>
+      <div class="navbar__actions">
+        <button type="button" id="theme-toggle-btn" class="theme-toggle" aria-label="Switch to dark theme" title="Dark / Light mode">
+          <svg class="icon theme-icon--moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon theme-icon--sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <a
+          href="https://play.google.com/store/apps/details?id=com.ugurozdemir.carhardcrush"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary btn-primary--sm"
+        >
+          <span>Google Play</span>
+          <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          </svg>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -698,6 +716,7 @@
           class="footer__play"
           data-i18n="footerPlay"
         >Google Play Listing</a>
+        <button type="button" id="footer-theme-btn" class="footer__lang mono">Dark</button>
         <button type="button" id="footer-lang-btn" class="footer__lang mono" data-i18n="footerLangBtn">TR</button>
       </div>
     </div>
