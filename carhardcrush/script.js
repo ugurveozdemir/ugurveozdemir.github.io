@@ -148,12 +148,8 @@
       timeOfDay: { en: 'Daylight · Clear Sky', tr: 'Gündüz · Açık Gökyüzü' },
       name: 'Suburb',
       description: {
-        en: 'Bright, wide-open starting stretch. Chain orange traffic cones (+10 each) to charge your first Monster transformation fast.',
-        tr: 'Geniş görüş açılı güneşli başlangıç etabı. Ardışık turuncu koni sıralarını toplayarak (+10) ilk Monster dönüşümünü hızla doldur.',
-      },
-      highlights: {
-        en: 'Cone chains · Suburban streets · Opening speed ramp',
-        tr: 'Koni zincirleri · Banliyö evleri · İlk ısınma temposu',
+        en: 'Wide-open starting stretch packed with orange cone chains for your first Monster run.',
+        tr: 'İlk Monster dönüşümün için turuncu koni dizileriyle dolu geniş başlangıç etabı.',
       },
       src: './images/suburb.jpg',
       alt: {
@@ -169,12 +165,8 @@
       timeOfDay: { en: 'Golden Hour · City Center', tr: 'Altın Saat · Şehir Merkezi' },
       name: 'Downtown',
       description: {
-        en: 'Traffic tightens between high-rises and elevated rail tracks. Brace for heavy tankers when WARNING: CHAOS AHEAD appears.',
-        tr: 'Yüksek binalar ve tren viyadüğü arasında trafik yoğunlaşıyor. WARNING: CHAOS AHEAD tabelası belirdiğinde tankerlere dikkat et.',
-      },
-      highlights: {
-        en: 'Chaos waves · Elevated train · Heavy tanker trucks',
-        tr: 'Chaos dalgaları · Tren viyadüğü · Tanker kamyonlar',
+        en: 'Tighter city lanes with heavy tankers when WARNING: CHAOS AHEAD flashes.',
+        tr: 'WARNING: CHAOS AHEAD uyarısıyla yoğunlaşan şehir içi şeritler ve tankerler.',
       },
       src: './images/downtown.jpg',
       alt: {
@@ -190,12 +182,8 @@
       timeOfDay: { en: 'Sunset · Industrial Strip', tr: 'Gün Batımı · Fabrika Hattı' },
       name: 'Industrial',
       description: {
-        en: 'Big rigs and school buses fill the lanes beneath an amber sky. Slip through tight gaps to build Weave x3 multipliers.',
-        tr: 'Turuncu ufuk çizgisi altında tırlar ve okul otobüsleri şeritleri dolduruyor. Dar aralıklardan geçip Weave x3 kombolarını büyüt.',
-      },
-      highlights: {
-        en: 'Weave combos · Heavy trucks · Amber sunset glow',
-        tr: 'Weave komboları · Ağır vasıtalar · Gün batımı ışığı',
+        en: 'Big rigs and school buses at sunset — prime ground for WEAVE x3 combos.',
+        tr: 'Gün batımında tırlar ve otobüsler arasında WEAVE x3 kombo hattı.',
       },
       src: './images/industrial.jpg',
       alt: {
@@ -211,12 +199,8 @@
       timeOfDay: { en: 'Dusk · Forest Highway', tr: 'Alacakaranlık · Orman Yolu' },
       name: 'Pine Forest',
       description: {
-        en: 'Past 170 KM/H, tall pines and crimson dusk narrow your sightlines. Well-timed Slow-Mo runs shine through this stretch.',
-        tr: 'Hız 170 KM/H bandını aşarken kızıl gökyüzü ve sık çam ormanı görüş hattını daraltıyor. Slow-Mo zamanlaması burada hayat kurtarır.',
-      },
-      highlights: {
-        en: 'Crimson dusk · High velocity · Sweeping curves',
-        tr: 'Kızıl alacakaranlık · Yüksek hız · Keskin virajlar',
+        en: '170+ KM/H crimson dusk highway where Slow-Mo saves tight runs.',
+        tr: '170+ KM/H hızda kızıl alacakaranlık; Slow-Mo burada hayat kurtarır.',
       },
       src: './images/pine-forest.jpg',
       alt: {
@@ -232,12 +216,8 @@
       timeOfDay: { en: 'Night · Blood Moon', tr: 'Gece · Kanlı Ay' },
       name: 'Witch Town',
       description: {
-        en: 'Maximum night-time tempo. Blaze past traffic at 195 KM/H beneath the blood moon and push every combo to the limit.',
-        tr: 'Gecenin en yüksek temposu. Kanlı ayın altında 195 KM/H hızla ters şeritte ak, yakın geçişlerle rekor skoru zorla.',
-      },
-      highlights: {
-        en: '195 KM/H pace · Night atmosphere · Massive combos',
-        tr: '195 KM/H tempo · Gece atmosferi · Büyük kombolar',
+        en: 'Peak 195 KM/H night speed beneath the red blood moon.',
+        tr: 'Kanlı ay altında 195 KM/H zirve hız ve gece komboları.',
       },
       src: './images/witch-town.jpg',
       alt: {
@@ -254,81 +234,46 @@
       navGameplay: 'Gameplay',
       navMechanics: 'Mechanics',
       navZones: 'Zones',
-      navFeatures: 'Features',
       navGallery: 'Gallery',
       navFaq: 'FAQ',
       heroMeta: 'Android · Free Download · Offline Play',
       heroHeadline: 'Wrong way, full speed. Crush everything.',
       heroSubhead:
-        'Swipe lanes with one thumb, grab 30 cones, trigger giant Monster wheels, and smash oncoming traffic across 5 day-to-night zones.',
+        'One-thumb arcade driving. Grab 30 cones, go Monster, and smash oncoming traffic.',
       heroPrimaryCta: 'Get it on Google Play',
       heroSecondaryCta: 'View screenshots',
-      statZonesLabel: 'Highway zones',
-      statZonesNote: 'Day to night',
-      statConesLabel: 'Cone goal',
-      statConesNote: 'Triggers Monster mode',
-      statThumbLabel: 'Thumb control',
-      statThumbNote: 'Instant lane swipes',
-      videoKicker: '01. Gameplay Video',
+      statZonesLabel: 'Day-to-night zones',
+      statConesLabel: 'Cones for Monster',
+      statThumbLabel: 'Thumb swipe control',
+      videoKicker: '01. Gameplay',
       videoTitle: '225 KM/H. 57 near misses. Zero crashes.',
-      videoSubtitle:
-        'Watch 27 seconds of real 60 FPS wrong-way slalom gameplay straight from Car Hard Crush on Android. Click play to stream directly here.',
+      videoSubtitle: '27 seconds of real 60 FPS Android gameplay.',
       videoStatSpeed: 'KM/H top pace',
       videoStatMisses: 'Near misses',
       videoStatFps: 'FPS capture',
       videoYoutubeCta: 'Watch on YouTube',
       videoPlayAria: 'Play Car Hard Crush gameplay video',
-      mechKicker: '02. Core Mechanics',
-      mechTitle: 'Speed, close calls, and pure destruction',
-      mechSubtitle:
-        'Every run is built for sharp reflexes. Take risks in oncoming lanes to grow your multiplier and unlock Monster mode.',
+      mechKicker: '02. Mechanics',
+      mechTitle: 'Dodge, charge, smash',
       monsterTitle: 'Grab 30 Cones, Go Monster',
       monsterDesc:
-        'Collect orange traffic cones (+10 each) to fill the 30-cone meter. Once Monster tires kick in, plow straight through traffic for CRUNCH! (+60) bonuses.',
+        'Collect 30 cones (+10) to trigger Monster tires and smash traffic for CRUNCH! (+60).',
       meterLabel: 'Cone Meter',
       modeNormalBtn: 'Cone Run',
       modeMonsterBtn: 'Monster Mode',
       meterMonsterNote: 'Monster active — plow straight through oncoming traffic.',
       meterNormalNote: '27 more cones needed to trigger Monster mode.',
-      slowTitle: 'Slow Down Time with Slow-Mo',
-      slowDesc:
-        'Trigger the hourglass power-up when lanes lock up. Thread narrow bridges and grab every cone while oncoming cars crawl.',
+      slowTitle: 'Slow-Mo',
+      slowDesc: 'Slow time with the hourglass to slip through tight gaps and snag cones.',
       weaveTitle: 'Weave Combos',
-      weaveDesc:
-        'Skim past headlights without a scratch. Each close call increments your WEAVE multiplier and awards instant +15 bonus points.',
+      weaveDesc: 'Skim past headlights without a scratch to stack WEAVE (+15) multipliers.',
       chaosTitle: 'WARNING: CHAOS AHEAD',
-      chaosDesc:
-        'When the black-and-yellow overhead gantry flashes, the pace spikes. Keep your cool as tankers, buses, and trucks close the gap.',
-      zonesKicker: '03. 5 Dynamic Zones',
-      zonesTitle: 'One highway from daylight to blood moon',
-      zonesSubtitle:
-        'Every zone shifts lighting, skyline, and traffic pace. Select a stop on the highway route below to preview it.',
+      chaosDesc: 'Pace spikes with tankers, buses, and trucks when the warning sign flashes.',
+      zonesKicker: '03. 5 Zones',
+      zonesTitle: 'Daylight to blood moon',
       speedLabel: 'Captured speed',
-      featKicker: '04. Why Car Hard Crush?',
-      featTitle: 'Fast launch, immediate arcade action',
-      featSubtitle:
-        'Created by Uğur Özdemir with a strict focus on punchy mobile arcade driving.',
-      feat1Title: 'One-Thumb Swiping',
-      feat1Desc:
-        'No cluttered buttons. Flick left or right for crisp lane changes past 190 KM/H.',
-      feat2Title: 'Play Offline Anywhere',
-      feat2Desc:
-        'Jump straight into a run on the commute or a quick break without needing a connection.',
-      feat3Title: 'Comic Impact Popups',
-      feat3Desc:
-        'Punchy CRUNCH! and WEAVE x3! bursts make every near miss and smash pop off the screen.',
-      feat4Title: 'Cone → Monster Loop',
-      feat4Desc:
-        'Chasing 30 cones turns defensive dodging into an offensive smashing spree.',
-      feat5Title: 'Escalating Traffic Waves',
-      feat5Desc:
-        'Cars, school buses, tanker trucks, and Chaos warnings keep every stretch unpredictable.',
-      feat6Title: 'Chase Your Best Run',
-      feat6Desc:
-        'Live speedometer and best-score tracking (like 25,576 in the showcase) keep one more run tempting.',
-      galKicker: '05. Screenshots',
-      galTitle: 'Real frames from the game',
-      galSubtitle: 'Click any screenshot to enlarge and browse with keyboard arrows.',
+      galKicker: '04. Gallery',
+      galTitle: 'Real gameplay frames',
       filterAll: 'All',
       filterPowerups: 'Power-Ups',
       filterZones: 'Zones',
@@ -336,27 +281,18 @@
       galCtaTitle: 'Get it on Google Play',
       galCtaDesc: 'Free download, offline play, and endless wrong-way chaos.',
       galCtaLink: 'Open store',
-      faqKicker: '06. FAQ',
-      faqTitle: 'Quick answers about Car Hard Crush',
-      faqSubtitle:
-        'Everything you need to know about gameplay, offline play, and Android download.',
+      faqKicker: '05. FAQ',
+      faqTitle: 'Quick answers',
       faq1Q: 'What is Car Hard Crush?',
       faq1A:
-        'Car Hard Crush is a free one-finger wrong-way arcade driving game for Android developed by Uğur Özdemir. You swipe between highway lanes against oncoming traffic, chain WEAVE close-call combos, collect cones, and smash cars in Monster Mode.',
+        'Car Hard Crush is a free one-finger wrong-way arcade driving game for Android by Uğur Özdemir. Swipe against oncoming traffic across 5 day-to-night zones, chain WEAVE combos, and smash cars in Monster Mode.',
       faq2Q: 'Can I play Car Hard Crush offline?',
-      faq2A:
-        'Yes. Car Hard Crush works fully offline on Android, so you can play quick arcade runs anywhere without an internet connection.',
-      faq3Q: 'How do you activate Monster Mode in Car Hard Crush?',
+      faq2A: 'Yes. Car Hard Crush is free on Google Play and works fully offline on Android.',
+      faq3Q: 'How do you activate Monster Mode?',
       faq3A:
-        'Collect 30 orange traffic cones (+10 points each) during a run to fill the cone meter. Once full, your car grows giant Monster tires and lets you smash straight through oncoming vehicles for CRUNCH! (+60) bonuses.',
-      faq4Q: 'How many highway zones are in Car Hard Crush?',
-      faq4A:
-        'Car Hard Crush features 5 continuous day-to-night zones: Suburb, Downtown, Industrial, Pine Forest, and Witch Town, each with its own atmosphere, speed ramp, and traffic intensity.',
-      faq5Q: 'Is Car Hard Crush free to download?',
-      faq5A: 'Yes, Car Hard Crush is free to download on Google Play for Android devices.',
-      ctaTitle: 'Ready to hit the wrong lane?',
-      ctaSubtitle:
-        'Download Car Hard Crush free on Google Play and see how far your next high-speed run takes you.',
+        'Collect 30 orange traffic cones (+10 each) to fill the meter, grow giant Monster wheels, and plow through oncoming traffic for CRUNCH! (+60) bonuses.',
+      ctaTitle: 'Hit the wrong lane',
+      ctaSubtitle: 'Free offline Android arcade driving on Google Play.',
       ctaDownload: 'Download Free on Google Play',
       ctaCopy: 'Copy Store Link',
       ctaCopied: 'Copied',
@@ -377,81 +313,46 @@
       navGameplay: 'Oynanış',
       navMechanics: 'Mekanikler',
       navZones: 'Bölgeler',
-      navFeatures: 'Özellikler',
       navGallery: 'Galeri',
       navFaq: 'SSS',
       heroMeta: 'Android · Ücretsiz · Çevrimdışı Oynanır',
       heroHeadline: 'Ters yönde tam gaz, önüne çıkanı ez.',
       heroSubhead:
-        'Tek parmakla şerit değiştir, 30 koniyi topla, dev tekerlekli Monster modunu aç ve gündüzden geceye 5 bölgede trafik kaosunu yar.',
+        'Tek parmakla ters şeritte sür. 30 koniyi topla, Monster ol, trafiği ez.',
       heroPrimaryCta: "Google Play'de İndir",
       heroSecondaryCta: 'Ekran görüntülerini gör',
-      statZonesLabel: 'Farklı bölge',
-      statZonesNote: 'Gündüzden geceye',
-      statConesLabel: 'Koni hedefi',
-      statConesNote: 'Monster modunu açar',
-      statThumbLabel: 'Parmak kontrol',
-      statThumbNote: 'Anlık şerit geçişi',
-      videoKicker: '01. Oynanış Videosu',
+      statZonesLabel: 'Gündüzden geceye bölge',
+      statConesLabel: 'Monster için koni',
+      statThumbLabel: 'Tek parmak kontrol',
+      videoKicker: '01. Oynanış',
       videoTitle: '225 KM/H. 57 yakın geçiş. Sıfır kaza.',
-      videoSubtitle:
-        'Car Hard Crush Android sürümünden 60 FPS gerçek ters şerit slalom oynanışını 27 saniyede izle. Oynat tuşuna basıp doğrudan burada izleyebilirsin.',
+      videoSubtitle: 'Android sürümünden 27 saniyelik gerçek 60 FPS oynanış.',
       videoStatSpeed: 'KM/H tepe hız',
       videoStatMisses: 'Yakın geçiş',
       videoStatFps: 'FPS kayıt',
       videoYoutubeCta: "YouTube'da İzle",
       videoPlayAria: 'Car Hard Crush oynanış videosunu oynat',
-      mechKicker: '02. Oyun Mekaniği',
-      mechTitle: 'Hız, yakın geçiş ve saf yıkım',
-      mechSubtitle:
-        'Her tur kısa sürer ama refleksleri sonuna kadar zorlar. Şeritte kalmak yerine risk al, kombo zincirini büyüt.',
+      mechKicker: '02. Mekanikler',
+      mechTitle: 'Sıyrıl, doldur, ez',
       monsterTitle: '30 Koniyi Topla, Monster Ol',
       monsterDesc:
-        'Yoldaki turuncu konileri (+10) toplayarak sayacı 30’a ulaştır. Dev tekerleklerle dönüşünce karşıdan gelen araçları ezerek CRUNCH! (+60) puan kazanırsın.',
+        '30 koni (+10) topla, dev lastiklerle araçları ezerek CRUNCH! (+60) kazan.',
       meterLabel: 'Koni Sayacı',
       modeNormalBtn: 'Normal Sürüş',
       modeMonsterBtn: 'Monster Modu',
-      meterMonsterNote: 'Monster dönüşümü aktif — araçları ezerek ilerle.',
+      meterMonsterNote: 'Monster aktif — araçları ezerek ilerle.',
       meterNormalNote: 'Dönüşüm için 27 koni daha gerekiyor.',
-      slowTitle: 'Slow-Mo ile Zamanı Yavaşlat',
-      slowDesc:
-        'Trafik sıkıştığında kum saati güçlendiricisiyle zamanı yavaşlat. Çelik köprü gibi dar geçişlerden hasarsız sıyrıl ve koni dizilerini kaçırma.',
+      slowTitle: 'Slow-Mo',
+      slowDesc: 'Kum saatiyle zamanı yavaşlat, dar aralıklardan hasarsız geç.',
       weaveTitle: 'Weave Komboları',
-      weaveDesc:
-        'Araçlara çarpmadan kıl payı yanlarından geç. Her yakın geçiş WEAVE çarpanını yükseltir ve anlık +15 bonus puan ekler.',
+      weaveDesc: 'Araçların yanından kıl payı geçip WEAVE (+15) çarpanını büyüt.',
       chaosTitle: 'WARNING: CHAOS AHEAD',
-      chaosDesc:
-        'Üst geçitte sarı-siyah uyarı tabelası belirdiğinde vites büyür. Tankerler, okul otobüsleri ve kamyonlar üst üste gelirken soğukkanlılığını koru.',
-      zonesKicker: '03. 5 Dinamik Bölge',
-      zonesTitle: 'Gündüzden kanlı aya tek otoyol',
-      zonesSubtitle:
-        'Her bölge kendi ışık atmosferini, trafik yoğunluğunu ve yol hızını getirir. Rotadaki duraklara tıklayıp geçişleri incele.',
+      chaosDesc: 'Uyarı tabelasıyla tempo artar; tankerler, otobüsler ve kamyonlar üst üste gelir.',
+      zonesKicker: '03. 5 Bölge',
+      zonesTitle: 'Gündüzden kanlı aya',
       speedLabel: 'Ekran görüntüsü hızı',
-      featKicker: '04. Neden Car Hard Crush?',
-      featTitle: 'Sade açılış, anında aksiyon',
-      featSubtitle:
-        'Geliştirici Uğur Özdemir tarafından doğrudan mobil arcade hissiyatına odaklanarak tasarlandı.',
-      feat1Title: 'Tek Parmakla Kaydır',
-      feat1Desc:
-        'Karmaşık tuşlar yok. Parmağını sağa veya sola kaydırarak 190+ KM/H hızda anında şerit değiştir.',
-      feat2Title: 'Çevrimdışı Oynanabilir',
-      feat2Desc:
-        'İnternet bağlantısı gerekmeden metroda, uçakta ya da kısa molalarda hemen piste çık.',
-      feat3Title: 'Çizgi Roman Efektleri',
-      feat3Desc:
-        'Her yakın geçiş ve ezme anında ekrana vuran CRUNCH! ve WEAVE x3! tepkileriyle yüksek vuruş hissi.',
-      feat4Title: 'Koni → Monster Döngüsü',
-      feat4Desc:
-        '30 koniyi doldurup kısa süreli yenilmezlik ve ezme gücüne ulaşmak risk almayı ödüllendirir.',
-      feat5Title: 'Yükselen Trafik Çeşitliliği',
-      feat5Desc:
-        'Otomobillerden tanker kamyonlara, otobüslerden Chaos dalgalarına kadar her metre farklı tepki ister.',
-      feat6Title: 'Kendi Rekorunu Kır',
-      feat6Desc:
-        'Canlı hız göstergesi ve üst skor takibiyle (örneğin 25.576 puan gibi) her koşuda çıtayı yükselt.',
-      galKicker: '05. Ekran Görüntüleri',
-      galTitle: 'Oyunun içinden gerçek kareler',
-      galSubtitle: 'Büyütmek ve ok tuşlarıyla gezmek için herhangi bir ekran görüntüsüne tıkla.',
+      galKicker: '04. Galeri',
+      galTitle: 'Oyundan gerçek kareler',
       filterAll: 'Tümü',
       filterPowerups: 'Güçlendiriciler',
       filterZones: 'Bölgeler',
@@ -459,27 +360,18 @@
       galCtaTitle: "Google Play'de İndir",
       galCtaDesc: 'Ücretsiz indir, çevrimdışı oyna ve ters şeritte rekor kır.',
       galCtaLink: 'Mağazayı aç',
-      faqKicker: '06. Sık Sorulan Sorular',
-      faqTitle: 'Car Hard Crush hakkında merak edilenler',
-      faqSubtitle:
-        'Oynanış, çevrimdışı mod ve Android indirme hakkında kısa yanıtlar.',
+      faqKicker: '05. SSS',
+      faqTitle: 'Kısa yanıtlar',
       faq1Q: 'Car Hard Crush nasıl bir oyun?',
       faq1A:
-        'Car Hard Crush, Uğur Özdemir tarafından geliştirilen ücretsiz ve tek parmakla oynanan bir Android ters yön arcade sürüş oyunudur. Karşıdan gelen trafiğe karşı şerit değiştirir, WEAVE komboları kurar, koni toplar ve Monster Modu ile araçları ezersin.',
-      faq2Q: 'Car Hard Crush internetsiz (çevrimdışı) oynanır mı?',
-      faq2A:
-        'Evet. Car Hard Crush Android cihazlarda tamamen çevrimdışı oynanabilir; internet bağlantısı olmadan her yerde hızlı turlar atabilirsin.',
-      faq3Q: 'Car Hard Crush’ta Monster Modu nasıl açılır?',
+        'Car Hard Crush, Uğur Özdemir tarafından geliştirilen ücretsiz ve tek parmakla oynanan Android ters yön arcade sürüş oyunudur. 5 bölgede WEAVE komboları kurar, Monster Modu ile araçları ezersin.',
+      faq2Q: 'Car Hard Crush çevrimdışı oynanır mı?',
+      faq2A: 'Evet. Google Play’de ücretsizdir ve Android’de tamamen internetsiz oynanabilir.',
+      faq3Q: 'Monster Modu nasıl açılır?',
       faq3A:
-        'Tur sırasında 30 adet turuncu trafik konisi (her biri +10 puan) toplayarak koni sayacını doldur. Sayaç dolduğunda aracın dev Monster lastiklerine geçer ve karşıdan gelen araçları ezerek CRUNCH! (+60) bonusu kazanırsın.',
-      faq4Q: 'Car Hard Crush’ta kaç bölge var?',
-      faq4A:
-        'Oyunda gündüzden geceye kesintisiz ilerleyen 5 farklı otoyol bölgesi bulunur: Suburb, Downtown, Industrial, Pine Forest ve Witch Town.',
-      faq5Q: 'Car Hard Crush ücretsiz mi?',
-      faq5A: 'Evet, Car Hard Crush’ı Android için Google Play’den ücretsiz indirebilirsin.',
-      ctaTitle: 'Piste çıkmaya hazır mısın?',
-      ctaSubtitle:
-        'Car Hard Crush’ı Google Play’den ücretsiz indir ve ters şeritte kendi rekorunu yazmaya başla.',
+        '30 turuncu trafik konisi (+10) toplayarak sayacı doldur, dev lastiklerle karşıdan gelen araçları ezerek CRUNCH! (+60) kazan.',
+      ctaTitle: 'Ters şeride çık',
+      ctaSubtitle: "Google Play'de ücretsiz ve çevrimdışı Android arcade sürüş.",
       ctaDownload: "Google Play'de Ücretsiz İndir",
       ctaCopy: 'Bağlantıyı Kopyala',
       ctaCopied: 'Kopyalandı',
@@ -614,7 +506,6 @@
       STRINGS[state.locale].speedLabel + ': ' + zone.speed;
     document.getElementById('zone-name').textContent = zone.name;
     document.getElementById('zone-desc').textContent = zone.description[state.locale];
-    document.getElementById('zone-highlights').textContent = zone.highlights[state.locale];
 
     var img = document.getElementById('zone-img');
     img.src = zone.src;
