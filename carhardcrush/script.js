@@ -251,10 +251,12 @@
   var STRINGS = {
     en: {
       pageTitle: 'Car Hard Crush — Wrong-Way Arcade Driving Game for Android',
+      navGameplay: 'Gameplay',
       navMechanics: 'Mechanics',
       navZones: 'Zones',
       navFeatures: 'Features',
       navGallery: 'Gallery',
+      navFaq: 'FAQ',
       heroMeta: 'Android · Free Download · Offline Play',
       heroHeadline: 'Wrong way, full speed. Crush everything.',
       heroSubhead:
@@ -267,7 +269,16 @@
       statConesNote: 'Triggers Monster mode',
       statThumbLabel: 'Thumb control',
       statThumbNote: 'Instant lane swipes',
-      mechKicker: '01. Core Mechanics',
+      videoKicker: '01. Gameplay Video',
+      videoTitle: '225 KM/H. 57 near misses. Zero crashes.',
+      videoSubtitle:
+        'Watch 27 seconds of real 60 FPS wrong-way slalom gameplay straight from Car Hard Crush on Android. Click play to stream directly here.',
+      videoStatSpeed: 'KM/H top pace',
+      videoStatMisses: 'Near misses',
+      videoStatFps: 'FPS capture',
+      videoYoutubeCta: 'Watch on YouTube',
+      videoPlayAria: 'Play Car Hard Crush gameplay video',
+      mechKicker: '02. Core Mechanics',
       mechTitle: 'Speed, close calls, and pure destruction',
       mechSubtitle:
         'Every run is built for sharp reflexes. Take risks in oncoming lanes to grow your multiplier and unlock Monster mode.',
@@ -288,12 +299,12 @@
       chaosTitle: 'WARNING: CHAOS AHEAD',
       chaosDesc:
         'When the black-and-yellow overhead gantry flashes, the pace spikes. Keep your cool as tankers, buses, and trucks close the gap.',
-      zonesKicker: '02. 5 Dynamic Zones',
+      zonesKicker: '03. 5 Dynamic Zones',
       zonesTitle: 'One highway from daylight to blood moon',
       zonesSubtitle:
         'Every zone shifts lighting, skyline, and traffic pace. Select a stop on the highway route below to preview it.',
       speedLabel: 'Captured speed',
-      featKicker: '03. Why Car Hard Crush?',
+      featKicker: '04. Why Car Hard Crush?',
       featTitle: 'Fast launch, immediate arcade action',
       featSubtitle:
         'Created by Uğur Özdemir with a strict focus on punchy mobile arcade driving.',
@@ -315,7 +326,7 @@
       feat6Title: 'Chase Your Best Run',
       feat6Desc:
         'Live speedometer and best-score tracking (like 25,576 in the showcase) keep one more run tempting.',
-      galKicker: '04. Screenshots',
+      galKicker: '05. Screenshots',
       galTitle: 'Real frames from the game',
       galSubtitle: 'Click any screenshot to enlarge and browse with keyboard arrows.',
       filterAll: 'All',
@@ -325,6 +336,24 @@
       galCtaTitle: 'Get it on Google Play',
       galCtaDesc: 'Free download, offline play, and endless wrong-way chaos.',
       galCtaLink: 'Open store',
+      faqKicker: '06. FAQ',
+      faqTitle: 'Quick answers about Car Hard Crush',
+      faqSubtitle:
+        'Everything you need to know about gameplay, offline play, and Android download.',
+      faq1Q: 'What is Car Hard Crush?',
+      faq1A:
+        'Car Hard Crush is a free one-finger wrong-way arcade driving game for Android developed by Uğur Özdemir. You swipe between highway lanes against oncoming traffic, chain WEAVE close-call combos, collect cones, and smash cars in Monster Mode.',
+      faq2Q: 'Can I play Car Hard Crush offline?',
+      faq2A:
+        'Yes. Car Hard Crush works fully offline on Android, so you can play quick arcade runs anywhere without an internet connection.',
+      faq3Q: 'How do you activate Monster Mode in Car Hard Crush?',
+      faq3A:
+        'Collect 30 orange traffic cones (+10 points each) during a run to fill the cone meter. Once full, your car grows giant Monster tires and lets you smash straight through oncoming vehicles for CRUNCH! (+60) bonuses.',
+      faq4Q: 'How many highway zones are in Car Hard Crush?',
+      faq4A:
+        'Car Hard Crush features 5 continuous day-to-night zones: Suburb, Downtown, Industrial, Pine Forest, and Witch Town, each with its own atmosphere, speed ramp, and traffic intensity.',
+      faq5Q: 'Is Car Hard Crush free to download?',
+      faq5A: 'Yes, Car Hard Crush is free to download on Google Play for Android devices.',
       ctaTitle: 'Ready to hit the wrong lane?',
       ctaSubtitle:
         'Download Car Hard Crush free on Google Play and see how far your next high-speed run takes you.',
@@ -336,7 +365,7 @@
       footerPlay: 'Google Play Listing',
       footerPrivacy: 'Privacy Policy',
       footerContact: 'Contact',
-      footerHome: 'Home',
+      footerHome: 'Uğur Özdemir',
       footerLangBtn: 'TR',
       themeToDark: 'Dark',
       themeToLight: 'Light',
@@ -345,10 +374,12 @@
     },
     tr: {
       pageTitle: 'Car Hard Crush — Ters Yönde Tam Gaz Arcade Yarış',
+      navGameplay: 'Oynanış',
       navMechanics: 'Mekanikler',
       navZones: 'Bölgeler',
       navFeatures: 'Özellikler',
       navGallery: 'Galeri',
+      navFaq: 'SSS',
       heroMeta: 'Android · Ücretsiz · Çevrimdışı Oynanır',
       heroHeadline: 'Ters yönde tam gaz, önüne çıkanı ez.',
       heroSubhead:
@@ -361,7 +392,16 @@
       statConesNote: 'Monster modunu açar',
       statThumbLabel: 'Parmak kontrol',
       statThumbNote: 'Anlık şerit geçişi',
-      mechKicker: '01. Oyun Mekaniği',
+      videoKicker: '01. Oynanış Videosu',
+      videoTitle: '225 KM/H. 57 yakın geçiş. Sıfır kaza.',
+      videoSubtitle:
+        'Car Hard Crush Android sürümünden 60 FPS gerçek ters şerit slalom oynanışını 27 saniyede izle. Oynat tuşuna basıp doğrudan burada izleyebilirsin.',
+      videoStatSpeed: 'KM/H tepe hız',
+      videoStatMisses: 'Yakın geçiş',
+      videoStatFps: 'FPS kayıt',
+      videoYoutubeCta: "YouTube'da İzle",
+      videoPlayAria: 'Car Hard Crush oynanış videosunu oynat',
+      mechKicker: '02. Oyun Mekaniği',
       mechTitle: 'Hız, yakın geçiş ve saf yıkım',
       mechSubtitle:
         'Her tur kısa sürer ama refleksleri sonuna kadar zorlar. Şeritte kalmak yerine risk al, kombo zincirini büyüt.',
@@ -382,12 +422,12 @@
       chaosTitle: 'WARNING: CHAOS AHEAD',
       chaosDesc:
         'Üst geçitte sarı-siyah uyarı tabelası belirdiğinde vites büyür. Tankerler, okul otobüsleri ve kamyonlar üst üste gelirken soğukkanlılığını koru.',
-      zonesKicker: '02. 5 Dinamik Bölge',
+      zonesKicker: '03. 5 Dinamik Bölge',
       zonesTitle: 'Gündüzden kanlı aya tek otoyol',
       zonesSubtitle:
         'Her bölge kendi ışık atmosferini, trafik yoğunluğunu ve yol hızını getirir. Rotadaki duraklara tıklayıp geçişleri incele.',
       speedLabel: 'Ekran görüntüsü hızı',
-      featKicker: '03. Neden Car Hard Crush?',
+      featKicker: '04. Neden Car Hard Crush?',
       featTitle: 'Sade açılış, anında aksiyon',
       featSubtitle:
         'Geliştirici Uğur Özdemir tarafından doğrudan mobil arcade hissiyatına odaklanarak tasarlandı.',
@@ -409,7 +449,7 @@
       feat6Title: 'Kendi Rekorunu Kır',
       feat6Desc:
         'Canlı hız göstergesi ve üst skor takibiyle (örneğin 25.576 puan gibi) her koşuda çıtayı yükselt.',
-      galKicker: '04. Ekran Görüntüleri',
+      galKicker: '05. Ekran Görüntüleri',
       galTitle: 'Oyunun içinden gerçek kareler',
       galSubtitle: 'Büyütmek ve ok tuşlarıyla gezmek için herhangi bir ekran görüntüsüne tıkla.',
       filterAll: 'Tümü',
@@ -419,6 +459,24 @@
       galCtaTitle: "Google Play'de İndir",
       galCtaDesc: 'Ücretsiz indir, çevrimdışı oyna ve ters şeritte rekor kır.',
       galCtaLink: 'Mağazayı aç',
+      faqKicker: '06. Sık Sorulan Sorular',
+      faqTitle: 'Car Hard Crush hakkında merak edilenler',
+      faqSubtitle:
+        'Oynanış, çevrimdışı mod ve Android indirme hakkında kısa yanıtlar.',
+      faq1Q: 'Car Hard Crush nasıl bir oyun?',
+      faq1A:
+        'Car Hard Crush, Uğur Özdemir tarafından geliştirilen ücretsiz ve tek parmakla oynanan bir Android ters yön arcade sürüş oyunudur. Karşıdan gelen trafiğe karşı şerit değiştirir, WEAVE komboları kurar, koni toplar ve Monster Modu ile araçları ezersin.',
+      faq2Q: 'Car Hard Crush internetsiz (çevrimdışı) oynanır mı?',
+      faq2A:
+        'Evet. Car Hard Crush Android cihazlarda tamamen çevrimdışı oynanabilir; internet bağlantısı olmadan her yerde hızlı turlar atabilirsin.',
+      faq3Q: 'Car Hard Crush’ta Monster Modu nasıl açılır?',
+      faq3A:
+        'Tur sırasında 30 adet turuncu trafik konisi (her biri +10 puan) toplayarak koni sayacını doldur. Sayaç dolduğunda aracın dev Monster lastiklerine geçer ve karşıdan gelen araçları ezerek CRUNCH! (+60) bonusu kazanırsın.',
+      faq4Q: 'Car Hard Crush’ta kaç bölge var?',
+      faq4A:
+        'Oyunda gündüzden geceye kesintisiz ilerleyen 5 farklı otoyol bölgesi bulunur: Suburb, Downtown, Industrial, Pine Forest ve Witch Town.',
+      faq5Q: 'Car Hard Crush ücretsiz mi?',
+      faq5A: 'Evet, Car Hard Crush’ı Android için Google Play’den ücretsiz indirebilirsin.',
       ctaTitle: 'Piste çıkmaya hazır mısın?',
       ctaSubtitle:
         'Car Hard Crush’ı Google Play’den ücretsiz indir ve ters şeritte kendi rekorunu yazmaya başla.',
@@ -430,7 +488,7 @@
       footerPlay: 'Google Play Sayfası',
       footerPrivacy: 'Gizlilik Politikası',
       footerContact: 'İletişim',
-      footerHome: 'Ana Sayfa',
+      footerHome: 'Uğur Özdemir',
       footerLangBtn: 'EN',
       themeToDark: 'Koyu',
       themeToLight: 'Açık',
@@ -637,6 +695,11 @@
     renderGallery();
     renderLightbox();
     applyTheme(state.theme);
+
+    var playBtn = document.getElementById('gameplay-play-btn');
+    if (playBtn) {
+      playBtn.setAttribute('aria-label', dict.videoPlayAria);
+    }
   }
 
   // Event bindings
@@ -762,6 +825,33 @@
       renderLightbox();
     }
   });
+
+  // Lite YouTube embed (loads iframe only on click)
+  var gameplayPlayBtn = document.getElementById('gameplay-play-btn');
+  if (gameplayPlayBtn) {
+    gameplayPlayBtn.addEventListener('click', function () {
+      var videoId = gameplayPlayBtn.getAttribute('data-video-id');
+      var box = document.getElementById('gameplay-video-box');
+      if (!videoId || !box) {
+        return;
+      }
+      var iframe = document.createElement('iframe');
+      iframe.className = 'video-lite__iframe';
+      iframe.src =
+        'https://www.youtube-nocookie.com/embed/' +
+        videoId +
+        '?autoplay=1&rel=0&playsinline=1';
+      iframe.title = 'Car Hard Crush Gameplay — 225 km/h. 57 near misses. Zero crashes.';
+      iframe.setAttribute(
+        'allow',
+        'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+      );
+      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      iframe.allowFullscreen = true;
+      box.innerHTML = '';
+      box.appendChild(iframe);
+    });
+  }
 
   // Copy store link
   var copyBtn = document.getElementById('copy-link-btn');
